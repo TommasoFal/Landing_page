@@ -7,7 +7,7 @@ body {
 
 a {
     text-decoration: none;
-    color: rgb(199, 199, 199);;
+    color: rgb(199, 199, 199);
 }
 
 .header-logo {
@@ -98,5 +98,37 @@ button {
 }
 
 
+.text-1 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin: 30px auto 60px;
+}
 
+.img {
+    width: 150px;
+    height: 150px;
+    border: solid #3882F6;
+    border-radius: 20px;
+    border-width: 5px;
+}
 
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.subtext {
+    width: 158px;
+    text-align: center;
+    color: rgb(134, 134, 134);
+
+}
