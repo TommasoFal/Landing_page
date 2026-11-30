@@ -130,5 +130,74 @@ button {
     width: 158px;
     text-align: center;
     color: rgb(134, 134, 134);
+}
 
+.hero-mid {
+    margin-bottom: 90px;
+}
+
+.hero-bot {
+    background-color: #E5E7EB;
+    padding: 80px;
+}
+
+.botbg {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    margin: auto;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    width: 800px;
+}
+
+.author {
+    display: flex;
+    justify-content: flex-end;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.hero-sign{
+    background-color: #3882F6;
+    width: 900px;
+    display: flex;
+    padding: 35px;
+    justify-content: space-around;
+    align-items: center;
+    margin: 100px auto;
+    border-radius: 10px;
+}
+
+.left-bot {
+    display: flex;
+    flex-direction: column;
+}
+
+.right-bot button {
+    border: solid white 1px;
+}
+
+.left-bot .subtext {
+    color: white;
+    width: 300px;
+    text-align: left;
+}
+
+.text-2 {
+    font-size: larger;
+    font-weight: bolder;
+    color: white;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: white;
+    padding: 30px;
+    text-align: center;
 }
