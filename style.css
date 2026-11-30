@@ -13,6 +13,8 @@ a {
 .header-logo {
     font-size: 24px;
     color: #F9FAF8;
+    display: flex;
+    flex-shrink: 0;
 }
 
 h1 {
@@ -34,6 +36,9 @@ h1 {
 .left-top{
     width: 400px;
     height: 230px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
 }
 p {
     font-size: 18px;
@@ -51,27 +56,31 @@ p {
     color: white;
     padding: 20px;
 }
-.header-link {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
+
 .head,
 .hero-top {
     display: flex;
-    margin: 0 300px;
+    margin: 0 auto;
+    width: 1000px;
+
 }
 
 .head {
     justify-content: space-between;
     margin-bottom: 30px;
-
+    flex-shrink: 0;
 }
 
 .hero-top {
     justify-content: space-between;
     padding: 60px 0;
     gap: 50px;    
+}
+
+.header-link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 button {
